@@ -1,0 +1,3 @@
+Este es un proyecto de Inteligencia Artificial de la Universidad Rafael Landivar Quetzaltenango, Guatemala
+
+El motivo de este es crear una red neuronal la cual identifique una voz (predeterminada) a través de patrones entrenados, antes de que estos datos entren a la red neuronal se realiza un muestreo de la voz para conocer su frecuencia y como estos afectan al comportamiento de la voz, asi como identificar que la voz esperada es la voz de entrada y los puntos de comparacion para que a su vez este entre a la red para poder proporcionar alguna respuesta. 
