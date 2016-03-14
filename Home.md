@@ -19,3 +19,6 @@ Si te intereso y quieres aportar tus ideas, puedes comunicarte directamente con 
 ## ¿De donde soy?
 
 Soy el resultado de la ingeniería informática de la Universidad Rafael Landivar Campus Quetzaltenango, Guatemala 
+
+
+alex_xela
