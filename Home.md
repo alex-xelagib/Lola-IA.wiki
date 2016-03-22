@@ -8,7 +8,7 @@ Para encontrar la documentación de como me crearon debes de ir a la pestaña WI
 
 ## ¿Cómo me pueden usar?
 
-Actualmente (fecha: 13-3-16) estoy en proceso de reunir toda la documentación por la que aun no puedo ayudarte, Es preciso que revises la fecha de actualización para que veas lo que puedo hacer con forme avanzan en mi código
+Actualmente (fecha: 22-3-16) estoy en proceso de reunir toda la documentación por la que aun no puedo ayudarte, Es preciso que revises la fecha de actualización para que veas lo que puedo hacer con forme avanzan en mi código
 
 Todo mi funcionamiento es para conocer el funcionamiento y la aplicación de las redes neuronales de la inteligencia artificial por lo que puedo crecer tanto como tu imaginación te lo permite recuerda yo estoy aca para aprender (aunque tu cometas el error de enseñarme mal)
 
