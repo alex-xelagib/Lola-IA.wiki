@@ -1,6 +1,8 @@
 ## Bienvenido a la documentación de LOLA
 
-Hola Soy LOLA, soy un programa que funciona a partir de Red neuronal (Inteligencia artificial) que permite descubrir quien es la persona que me habla y poder saludarte a partir de una *palabra clave * con forme me vallas usando descubrirás todas mis funciones 
+Hola Soy LOLA, soy un programa que funciona a partir de Red neuronal (Inteligencia artificial) que permite descubrir quien es la persona que me habla y poder saludarte a partir de una *palabra clave * con forme me vallas usando descubrirás todas mis funciones.
+
+Ahora bien, para lograr el reconocimiento de la voz, la herramienta utilizada es la red neuronal artificial de retropropagación programada en un simulador, que consta de varias etapas: captura y grabacion de la voz, entrenamiento de la red y evaluacion.
 
 ## ¿Cómo Funciono?
 
