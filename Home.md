@@ -8,6 +8,8 @@ Ahora bien, para lograr el reconocimiento de la voz, la herramienta utilizada es
 
 Para encontrar la documentación de como me crearon debes de ir a la pestaña WIKI y luego encontrar diferentes paginas para que veas como me fueron moldeando a lo que hoy soy (revisa las diversas paginas que están a tu lado derecho) 
 
+Descarga el código que ya esta en este Repositorio (este esta escrito en Matlab 2009a es necesario que trabajes con el mismo pues hay extensiones que pueden dejar de funcionar) al terminar de descargarlo entra a INICIO.M y ejecuta el programa
+
 ## ¿Cómo me pueden usar?
 
 Actualmente (fecha: 24-3-16) estoy en proceso de crear en entorno en donde me funcionare, ya tengo mi interface y algunos audios y ya puedo normalizar la voz, este al pendiente (actualizacion de fecha) para conocer lo que puedo hacer  
