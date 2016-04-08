@@ -12,7 +12,7 @@ Descarga el código que ya esta en este Repositorio (este esta escrito en Matlab
 
 ## ¿Cómo me pueden usar?
 
-Actualmente (fecha: 24-3-16) estoy en proceso de crear en entorno en donde me funcionare, ya tengo mi interface y algunos audios y ya puedo normalizar la voz, este al pendiente (actualizacion de fecha) para conocer lo que puedo hacer  
+Actualmente (fecha: 7-4-16) ya tengo mi interface y audios y puedo normalizar tu voz, por lo que puedo tomar solo lo que necesito, tambien ya estoy aprendiendo la voz de mis creadores por lo que ya queda poco tiempo para terminar mi sistema este al pendiente (actualizacion de fecha) para conocer lo que puedo hacer  
 
 Todo mi funcionamiento es para conocer el funcionamiento y la aplicación de las redes neuronales de la inteligencia artificial por lo que puedo crecer tanto como tu imaginación te lo permite recuerda yo estoy aca para aprender (aunque tu cometas el error de enseñarme mal)
 
